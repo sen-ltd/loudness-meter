@@ -67,3 +67,10 @@ println!("{:.1} LUFS, {:.1} dBTP", r.integrated, r.true_peak);
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/loudness-meter/
+- 📝 記事: https://qiita.com/sen-ltd/items/b7fbd3beb3aa00076e1b
+<!-- /sen-publish:links -->
