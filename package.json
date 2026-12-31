@@ -1,0 +1,24 @@
+{
+  "name": "loudness-meter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Loudness (LUFS) and true-peak meter for audio files. Rust core, in the browser and on the command line.",
+  "scripts": {
+    "dev": "vite",
+    "build": "svelte-check --tsconfig ./tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "wasm": "tools/build-wasm.sh"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.64.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

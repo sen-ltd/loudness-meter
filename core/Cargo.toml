@@ -1,0 +1,23 @@
+[package]
+name = "loudness-meter"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "ITU-R BS.1770 / EBU R 128 loudness and true-peak meter. No dependencies."
+
+[lib]
+name = "loudness"
+
+[[bin]]
+name = "loudness"
+path = "src/bin/loudness.rs"
+doc = false
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev]
+opt-level = 2
